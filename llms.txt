@@ -1,0 +1,24 @@
+# Palo Alto Dispatch
+
+> The Palo Alto Dispatch is a free weekly email newsletter about Palo Alto, Menlo Park and East Palo Alto, CA, sent Thursdays at 6 AM Pacific and published by Neighborhood Press LLC. It covers city council decisions, land-use and permit notices, road and transit changes, school district news, openings and closings, with one section per neighborhood. Every item links its public source. It is researched and written with AI tools, and an editor reads every issue before it goes out.
+
+## Key pages
+- [This week in Palo Alto, Menlo Park and East Palo Alto](https://www.paloaltodispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Standards](https://www.paloaltodispatch.com/standards/): publisher, sources, sponsors, corrections
+- [Subscribe](https://www.paloaltodispatch.com/): free, one email a week
+
+## Neighborhoods
+- [Downtown Palo Alto](https://www.paloaltodispatch.com/downtown-palo-alto/): University Avenue from the Palo Alto Caltrain station to Lytton Plaza at Emerson Street, with City Hall and King Plaza on Hamilton Avenue.
+- [Crescent Park](https://www.paloaltodispatch.com/crescent-park/): Streets between University and Channing avenues out to Edgewood Drive, with Eleanor Pardee Park, its playgrounds and its community gardens, on Center Drive.
+- [Community Center](https://www.paloaltodispatch.com/community-center/): Around Embarcadero and Middlefield roads, with Rinconada Park, the Lucie Stern Community Center, the Junior Museum and Zoo, and Rinconada Library on Newell Road.
+- [Evergreen Park and California Avenue](https://www.paloaltodispatch.com/evergreen-park/): The California Avenue business district beside the California Avenue Caltrain station, with Peers Park and its playgrounds, tennis courts and dog park on Park Boulevard.
+- [College Terrace](https://www.paloaltodispatch.com/college-terrace/): Streets such as College, Amherst and Cornell between Stanford Avenue, El Camino Real and California Avenue, with the 1936 College Terrace Library on Wellesley Street.
+- [Midtown](https://www.paloaltodispatch.com/midtown/): The Midtown shopping district on the 2600 to 2800 blocks of Middlefield Road and on Colorado Avenue, with Hoover Park, beside Matadero Creek, on Cowper Street.
+- [Barron Park](https://www.paloaltodispatch.com/barron-park/): Streets around Laguna and Matadero avenues, with Bol Park, its walking and bike trails, the Native Plant Garden and the paved path beside Matadero Creek.
+- [South Palo Alto](https://www.paloaltodispatch.com/south-palo-alto/): Mitchell Park on East Meadow Drive, with the Magical Bridge Playground and dog park, plus the Mitchell Park Library and Community Center and Cubberley Community Center on Middlefield Road.
+- [Palo Alto Foothills](https://www.paloaltodispatch.com/palo-alto-foothills/): The hills along Page Mill Road and Arastradero Road, with the trails of Foothills Nature Preserve and Pearson-Arastradero Preserve.
+- [Downtown Menlo Park](https://www.paloaltodispatch.com/downtown-menlo-park/): Santa Cruz Avenue and Fremont Park at University Drive, the Caltrain station on Merrill Street, plus Burgess Park on Laurel Street and the library on Alma Street.
+- [Belle Haven](https://www.paloaltodispatch.com/belle-haven/): Between US 101, Willow Road and the Dumbarton rail corridor, with the Belle Haven Community Campus, its library and pool, and Kelly Park on Terminal Avenue.
+- [The Willows](https://www.paloaltodispatch.com/the-willows/): Streets between San Francisquito Creek, Middlefield Road, Willow Road and US 101, including Woodland Avenue and Menalto Avenue.
+- [Sharon Heights](https://www.paloaltodispatch.com/sharon-heights/): Hillside streets near Sand Hill Road and Interstate 280, with Sharon Park's lake, gazebo, playground and walking path on Monte Rosa Drive.
+- [East Palo Alto](https://www.paloaltodispatch.com/east-palo-alto/): City Hall and Bell Street Park on University Avenue, Martin Luther King Jr. Park on Daisy Lane, and Cooley Landing Park at the end of Bay Road.
